@@ -45,7 +45,7 @@ public class JwtFilter extends OncePerRequestFilter {
 				System.out.println("invalid token please relogin");
 				response.setStatus(HttpServletResponse.SC_UNAUTHORIZED);
 				response.setContentType("application/json");
-				response.getWriter().write("{\"error\": \"Invalid or expired JWT token\"}");
+				response.getWriter().write("{\"error\": \"Invalid or expired JWT token ...\"}");
 				return;
 			}
 
