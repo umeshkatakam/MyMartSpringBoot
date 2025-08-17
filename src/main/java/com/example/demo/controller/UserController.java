@@ -27,6 +27,9 @@ public class UserController {
 	@GetMapping("/all")
 	public List<User> all() {
 		System.out.println(" in the user controller");
+			int x = 10 / 0;
+		 
+
 		return repo.findAll();
 	}
 
